@@ -17,7 +17,7 @@ export default class RuleHambuger extends Rule{
         }
     }
 
-    check(txt){
+    check =(txt) => {
         return txt.match(/🍔/g)?.length > 0;
     }
 
