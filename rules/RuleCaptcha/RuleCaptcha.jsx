@@ -75,7 +75,6 @@ function Captcha({regenerate, correct}){
                         initializeCaptcha(
                             canvasRef.current.getContext('2d'));
                         let rulecaptcha = new RuleCaptcha();
-                        window.alert(captchaText);
                         rulecaptcha.check(); 
                     }
                 }

@@ -15,6 +15,7 @@ import RuleChess from "./RuleChess/RuleChess";
 
 
 var rules = [
+    new RuleCaptcha(),
     new RuleChess(),
     new Rule(
         "您的密码必须包含闰年。",
@@ -93,7 +94,6 @@ var rules = [
             return false;
         }
     ),
-    new RuleCaptcha(),
     new RuleHambuger(),
     new Rule( 
         "您的密码应至少包含5个字符。",

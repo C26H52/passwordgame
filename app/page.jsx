@@ -135,11 +135,6 @@ export default function Home(){
             </div>
 
         </div>
-        <footer className={styles.footer}>
-        Göz atın <a href="https://github.com/TMBilalTM" target="_blank">GitHub</a><br/>
-            BilalTM&nbsp;
-
-        </footer>
         </>
       )
 }
