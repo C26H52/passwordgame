@@ -802,6 +802,7 @@ export default class RuleChess extends Rule{
         }
     }
     check = (txt) => {
+        console.log(chess.sol)
         return txt.includes(chess.sol)
      }
 }

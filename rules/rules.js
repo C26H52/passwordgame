@@ -110,6 +110,7 @@ var rules = [
         (t) => {
             const yearRegex = /\b\d+\b/g;
             const years = t.match(yearRegex);
+            console.log(years)
             if (years) {
                 for (let i = 0; i < years.length; i++) {
                     const year = parseInt(years[i]);
@@ -146,6 +147,7 @@ var rules = [
                 Ts: 117, Og: 118
             };
             const sum = elements.reduce((acc, el) => acc + (atomicNumbers[el] || 0), 0);
+            console.log(sum)
             return sum === 200;
         }
     ),

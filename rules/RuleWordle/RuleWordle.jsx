@@ -36,7 +36,6 @@ export default class RuleWordle extends Rule{
     }
 
     check(txt){
-        console.log("check", this.solution)
         let r = new RegExp(`(${this.solution})`, "i");
         return r.test(txt); 
     }

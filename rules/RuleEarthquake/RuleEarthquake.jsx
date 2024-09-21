@@ -18,7 +18,7 @@ export default class RuleEarthquake extends Rule {
     }
 
     check = (txt) => {
-        return this.timePassed && !/[💧🌊💦]/.test(txt);
+        return this.timePassed && !(txt.match("💧") || txt.match("🌊") || txt.match("💦"));
     }
 }
 

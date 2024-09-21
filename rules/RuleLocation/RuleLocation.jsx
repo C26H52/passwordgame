@@ -228,6 +228,7 @@ export default class RuleLocation extends Rule{
     }
     check = (txt) => {
         let r = RegExp(`(?:${this.location.title})`, "i");
+        console.log(r)
         return r.test(txt);
     }
 }
