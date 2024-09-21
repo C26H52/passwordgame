@@ -4,7 +4,7 @@ import Rule from "../Rule";
 // This is the rule that remove a hamburer from the password every two minutes, and check if the number of hamburgers is more than 0.
 export default class RuleHambuger extends Rule{
     constructor(){
-        super("哈基米想吃麦当劳了！每分钟他会吃掉三个汉堡包！请确保您的密码中有至少一个汉堡包！🍔");
+        super("哈基米想吃麦当劳了！每分钟他会吃掉三个汉堡包！请确保您的密码中有至少一个汉堡包🍔！但也不能一次性喂得太多，否则他会撑死的");
         this.renderItem = ({pswd, setPswd, shakePasswordBox, correct}) => {
             return (
                 <Hambuger 
@@ -17,8 +17,8 @@ export default class RuleHambuger extends Rule{
         }
     }
 
-    check =(txt) => {
-        return txt.match(/🍔/g)?.length > 0;
+    check = (txt) => {
+        return txt.match(/🍔/g)?.length > 0 && txt.match(/🍔/g)?.length < 10;
     }
 
 }

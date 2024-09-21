@@ -8,7 +8,7 @@ function RuleBox({heading, msg, correct, renderItem, propsToChild}) {
             <div className={`rulebox-top ${correct? "rule-correct": "rule-err" }`}>
                 {correct?"\u{2705}":"\u{274C}"} {heading}
             </div>
-            <div className="rulebox-desc">
+            <div className="rulebox-desc" style={{ whiteSpace: 'pre-line' }}>
                 {msg}
                 {renderItem===undefined? null: renderItem(propsToChild)}
             </div>

@@ -47,7 +47,7 @@ function PasswordBox(props, ref) {
     return ( 
         <>
             <div className="pswdbox_label">
-                Password length
+                Set your password with non-Chinese characters
                 <span className="psswd_len">
                     {pswd.length}
                 </span>

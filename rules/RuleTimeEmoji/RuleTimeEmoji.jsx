@@ -62,7 +62,6 @@ export default class RuleTimeEmoji extends Rule{
         super("您的密码应包含当前时间表情符号（最接近的半点或整点）。");
         this.nearestHalfHour = getCurrentNearestHalfHour();
         this.currentTimeEmoji = hourToEmoji[this.nearestHalfHour];
-        console.log(this.nearestHalfHour, this.currentTimeEmoji);
     }
 
     check = (txt) => {
