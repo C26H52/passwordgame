@@ -21,10 +21,10 @@ export default function Home(){
     const [gameOverModalVisible, setGameOverModalVisible] = useState(false);
     let i;
 
-    const f14g_1 = "您已成功创建安全密码。 \u{1F389}\u{1F389}"
-    const fIAg_2 = "VFNDVEYtSntUaDFzXzE1XzRfU3Qwck5HX1BANTV3MHJkIX0="
+    const f14g_1 = "恭喜你，你已成功创建安全密码！ \u{1F389}\u{1F389}"
+    const fIAg_2 = "VmtkbmVHTXhPSGhPVmpnd1dERk9NRTFJU2s5U01UbFJVVVJWTVdSNlFubGFRMFZM"
     function decodeF14g2FromBase64(encodedF14g2) {
-        const decodedF14g2 = atob(encodedF14g2);
+        const decodedF14g2 = atob(atob(atob(encodedF14g2)));
         return decodedF14g2;
     }
     useEffect(() => {

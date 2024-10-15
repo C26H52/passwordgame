@@ -91,11 +91,9 @@ function Captcha({regenerate, correct}){
                     overflow: 'hidden',
                     backgroundColor: 'transparent'
                 }}>
-                    <img class="icon" src="https://htmlacademy.ru/assets/icons/reload-6x-white.png" style={{position: 'relative', left: '0px', width: '24px', height: '24px'}}></img>
+                    <img class="icon" src="yenile.png" style={{position: 'relative', left: '0px', width: '24px', height: '24px'}}></img>
                 </button>
             </div>
         </div>
     );
 }
-
-

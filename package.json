@@ -3,15 +3,17 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev && node server.js",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
   },
   "dependencies": {
     "@formkit/auto-animate": "^0.7.0",
+    "axios": "^1.7.7",
     "eslint": "8.48.0",
     "eslint-config-next": "13.4.19",
+    "express": "^4.21.1",
     "next": "13.4.19",
     "react": "^18.1.0",
     "react-captcha-code": "^1.0.7",

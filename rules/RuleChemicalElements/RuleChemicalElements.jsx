@@ -1,8 +1,5 @@
 import Rule from "../Rule";
 
-
-
-
 export default class RuleChemicalElements extends Rule{
     constructor(){
         super("您的密码必须包含给定原子序数的化学元素：");

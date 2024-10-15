@@ -15,18 +15,17 @@ import RuleChess from "./RuleChess/RuleChess";
 import RuleChair from "./RuleChair/RuleChair";
 import RulePrimeLength from "./RulePrimeLength/RulePrimeLength";
 import RuleCurrentTime from "./RuleCurrentTime/RuleCurrentTime";
+import RuleColor from "./RuleColor/RuleColor";
 
 var rules = [
     new Rule( 
         "您的密码应至少包含5个字符。",
         (t) => t?.length >= 5
     ),
-    //write a rule that checks if the password contains a number
     new Rule( 
         "您的密码必须包含数字。",
         (t) => /\d/.test(t)
     ),
-    //write a rule that checks if the password contains a uppercase letter
     new Rule( 
         "您的密码必须包含大写字母。",
         (t) => /[A-Z]/.test(t)
@@ -110,7 +109,6 @@ var rules = [
         (t) => {
             const yearRegex = /\b\d+\b/g;
             const years = t.match(yearRegex);
-            console.log(years)
             if (years) {
                 for (let i = 0; i < years.length; i++) {
                     const year = parseInt(years[i]);
@@ -147,7 +145,6 @@ var rules = [
                 Ts: 117, Og: 118
             };
             const sum = elements.reduce((acc, el) => acc + (atomicNumbers[el] || 0), 0);
-            console.log(sum)
             return sum === 200;
         }
     ),
@@ -158,6 +155,7 @@ var rules = [
         (t) => /i am loved|i am worthy|i am enough/i.test(t)
     ),
     new RuleHambuger(),
+    new RuleColor(),
     new Rule(
         "您的密码必须包含其长度。",
         (t) => {
