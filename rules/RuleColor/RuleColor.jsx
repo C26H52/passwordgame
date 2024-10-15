@@ -1,6 +1,5 @@
 import React, { Component } from 'react';
 import Rule from "../Rule";
-import ReloadButton from "../../Components/ReloadButton";
 
 export default class RuleColor extends Rule {
     constructor() {
