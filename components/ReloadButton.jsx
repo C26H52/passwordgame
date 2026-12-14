@@ -11,7 +11,7 @@ function Reload({onClick, reloadsLeft, hidden}) {
                 <Image 
                     width="24" 
                     height="24" 
-                    src="/reload.png" 
+                    src="/yenile.png"
                     alt="reload"
                     className={styles.reload_img}
                 />

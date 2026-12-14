@@ -3,9 +3,10 @@ import Rule from "../Rule";
 import React from "react";
 import dynamic from 'next/dynamic';
 
-const Chessboard = dynamic(() => import('./chessboardjsx'), {
-  ssr: false  // <- this do the magic ;)
-});
+const Chessboard = dynamic(
+    () => import('react-chessboard').then(module => module.Chessboard),
+    { ssr: false }
+);
 
 let B = [{
     sol: "Nf6+",
@@ -795,8 +796,8 @@ export default class RuleChess extends Rule{
             }
         this.renderItem = () => {
             return (
-                <div>
-                    <Chessboard position={chess.fen}/>
+                <div style={{ width: "100%", maxWidth: 400 }}>
+                    <Chessboard options={{ position: chess.fen }} />
                 </div>
             );
         }

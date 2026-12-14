@@ -1,10 +1,12 @@
 # PasswordGame
 
-### 操作
+### 本地运行
 
-3. 在 `/passwordgame`目录下`npm install` 
-4. 运行 `npm run dev` 
-5. 访问 `http://localhost:3000` 
+使用 Node.js 22.13 以上的受支持版本。在项目目录运行 `npm ci`，再运行 `npm run dev` 并访问 http://127.0.0.1:3000 。
+
+### 发布前检查
+
+依次运行 `npm audit`、`npm run lint` 和 `npm run build`。生产环境用 `npm start` 启动，默认仅监听本机地址，公网访问通过反向代理转发。
 
 ### 待实现功能
 
